@@ -12,8 +12,8 @@
       "fields": [
         { "key": "OS", "value": "NixOS (flakes)" },
         { "key": "Editor", "value": "Helix (hx)" },
-        { "key": "Interface", "value": "TUIs & CLIs" },
-        { "key": "Languages", "value": "Rust, Lua" },
+        { "key": "Prefer", "value": "TUIs & CLIs" },
+        { "key": "Favourite Languages", "value": "{{languages}}" },
         { "key": "Flagship", "value": "tapes" },
         { "key": "Uptime", "value": "{{uptime}}" }
       ]
@@ -21,9 +21,12 @@
     {
       "title": "- Environment",
       "fields": [
-        { "key": "Host", "value": "{{name}}" },
+        { "key": "Host", "value": "futurekismo-oss" },
         { "key": "Location", "value": "{{location}}" },
-        { "key": "Shell", "value": "TTY / Pure Terminal" }
+        { "key": "Shell", "value": "Zsh" },
+        { "key": "Terminal", "value": "Zinc" },
+        { "key": "Compositor", "value": "Mango, Hyprland" },
+        { "key": "Colorscheme", "value": "Catppuccin Macho" }
       ]
     }
   ],
