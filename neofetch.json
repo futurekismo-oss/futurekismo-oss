@@ -1,4 +1,6 @@
 {
+  "image": "https://spectrum.ieee.org/media-library/photo-of-vcr-vhs-videocassette-recording-tapes.jpg?id=25581178&width=2000&height=1500&coordinates=0%2C0%2C0%2C0",
+  "removeBackground": true,
   "colors": {
     "background": "#eff1f5, #1e1e2e",
     "title": "#1e66f5, #89b4fa",
@@ -31,6 +33,17 @@
     }
   ],
   "stats": {
-    "title": "- GitHub Telemetry"
+    "title": "- GitHub Telemetry",
+    "enabled": true,
+    "rows": [
+      {
+        "left": { "key": "Followers", "value": "{{followers}}" },
+        "right": { "key": "Stars", "value": "{{stars}}" }
+      },
+      {
+        "left": { "key": "Issues", "value": "{{issues}}" },
+        "right": { "key": "PRs", "value": "{{prs}}" }
+      }
+    ]
   }
 }
