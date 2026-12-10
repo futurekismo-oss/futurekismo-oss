@@ -143,7 +143,6 @@
         "left": { "key": "Issues", "value": "{{issues}}" },
         "right": { "key": "PRs", "value": "{{prs}}" }
       },
-      "loc",
       {
         "left": { "key": "Lines of Code", "value": "{{loc}}" }
       }
