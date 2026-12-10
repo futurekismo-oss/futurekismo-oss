@@ -1,5 +1,5 @@
 {
-  "image": "https://spectrum.ieee.org/media-library/photo-of-vcr-vhs-videocassette-recording-tapes.jpg?id=25581178&width=2000&height=1500&coordinates=0%2C0%2C0%2C0",
+  "image": "https://raw.githubusercontent.com/futurekismo-oss/tapes/refs/heads/main/media/icon.svg",
   "removeBackground": true,
   "colors": {
     "background": "#eff1f5, #1e1e2e",
@@ -24,11 +24,19 @@
       "title": "- Environment",
       "fields": [
         { "key": "Host", "value": "futurekismo-oss" },
-        { "key": "Location", "value": "{{location}}" },
         { "key": "Shell", "value": "Zsh" },
         { "key": "Terminal", "value": "Zinc" },
         { "key": "Compositor", "value": "Mango, Hyprland" },
         { "key": "Colorscheme", "value": "Catppuccin Macho" }
+      ]
+    },
+    {
+      "title": "- Laptop Stats",
+      "fields": [
+        { "key": "Architecture", "value": "x86_64" },
+        { "key": "CPU", "value": "Celeron N4020 (2) @ 2.80GHz" },
+        { "key": "RAM", "value": "8 GiB" },
+        { "key": "GPU", "value": "Intel UHD Graphics 600" }
       ]
     }
   ],
@@ -37,12 +45,19 @@
     "enabled": true,
     "rows": [
       {
-        "left": { "key": "Followers", "value": "{{followers}}" },
+        "left": { "key": "Repos", "value": "{{repos}}" },
         "right": { "key": "Stars", "value": "{{stars}}" }
+      },
+      {
+        "left": { "key": "Commits", "value": "{{commits}}" },
+        "right": { "key": "Followers", "value": "{{followers}}" }
       },
       {
         "left": { "key": "Issues", "value": "{{issues}}" },
         "right": { "key": "PRs", "value": "{{prs}}" }
+      },
+      {
+        "left": { "key": "Lines of Code", "value": "{{loc}}" }
       }
     ]
   }
