@@ -1,6 +1,6 @@
 {
   "image": "https://raw.githubusercontent.com/futurekismo-oss/tapes/main/media/logo.png",
-  "removeBackground": true,
+  "removeBackground": false,
   "coloredImage": true,
   "backgroundColor": "#1e1e2e, #1e1e2e",
   "separatorColor": "#585b70, #585b70",
@@ -143,7 +143,10 @@
         "left": { "key": "Issues", "value": "{{issues}}" },
         "right": { "key": "PRs", "value": "{{prs}}" }
       },
-      "loc"
+      "loc",
+      {
+        "left": { "key": "Lines of Code", "value": "{{loc}}" }
+      }
     ]
   }
 }
