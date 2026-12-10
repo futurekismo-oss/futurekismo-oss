@@ -1,6 +1,7 @@
 {
   "image": "https://raw.githubusercontent.com/futurekismo-oss/tapes/refs/heads/main/media/icon.svg",
   "removeBackground": true,
+  "coloredImage": "true",
   "colors": {
     "background": "#eff1f5, #1e1e2e",
     "title": "#1e66f5, #89b4fa",
