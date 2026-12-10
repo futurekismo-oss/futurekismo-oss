@@ -1,0 +1,33 @@
+{
+  "colors": {
+    "background": "#eff1f5, #1e1e2e",
+    "title": "#1e66f5, #89b4fa",
+    "key": "#8839ef, #cba6f7",
+    "value": "#4c4f69, #cdd6f4",
+    "separator": "#9ca0b0, #585b70"
+  },
+  "sections": [
+    {
+      "title": "{{username}}@nixos",
+      "fields": [
+        { "key": "OS", "value": "NixOS (flakes)" },
+        { "key": "Editor", "value": "Helix (hx)" },
+        { "key": "Interface", "value": "TUIs & CLIs" },
+        { "key": "Languages", "value": "Rust, Lua" },
+        { "key": "Flagship", "value": "tapes" },
+        { "key": "Uptime", "value": "{{uptime}}" }
+      ]
+    },
+    {
+      "title": "- Environment",
+      "fields": [
+        { "key": "Host", "value": "{{name}}" },
+        { "key": "Location", "value": "{{location}}" },
+        { "key": "Shell", "value": "TTY / Pure Terminal" }
+      ]
+    }
+  ],
+  "stats": {
+    "title": "- GitHub Telemetry"
+  }
+}
