@@ -2,47 +2,133 @@
   "image": "https://github.com/futurekismo-oss/tapes/blob/main/media/logo.png?raw=true",
   "removeBackground": true,
   "coloredImage": true,
-  "colors": {
-    "background": "#1e1e2e",
-    "title": "#89b4fa",
-    "key": "#cba6f7",
-    "value": "#cdd6f4",
-    "separator": "#585b70"
-   },
+  "backgroundColor": "#1e1e2e, #1e1e2e",
+  "separatorColor": "#585b70, #585b70",
   "sections": [
     {
       "title": "{{username}}@nixos",
+      "titleColor": {
+        "text": "#89b4fa, #89b4fa",
+        "line": "#585b70, #585b70"
+      },
       "fields": [
-        { "key": "OS", "value": "NixOS (flakes)" },
-        { "key": "Editor", "value": "Helix (hx)" },
-        { "key": "Prefer", "value": "TUIs & CLIs" },
-        { "key": "Favourite Languages", "value": "{{languages}}" },
-        { "key": "Flagship", "value": "tapes" },
-        { "key": "Uptime", "value": "{{uptime}}" }
+        {
+          "key": "OS",
+          "value": "NixOS (flakes)",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "Editor",
+          "value": "Helix (hx)",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "Prefer",
+          "value": "TUIs & CLIs",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "Favourite Languages",
+          "value": "{{languages}}",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "Flagship",
+          "value": "tapes",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "Uptime",
+          "value": "{{uptime}}",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        }
       ]
     },
     {
       "title": "- Environment",
+      "titleColor": {
+        "text": "#89b4fa, #89b4fa",
+        "line": "#585b70, #585b70"
+      },
       "fields": [
-        { "key": "Host", "value": "futurekismo-oss" },
-        { "key": "Shell", "value": "Zsh" },
-        { "key": "Terminal", "value": "Zinc" },
-        { "key": "Compositor", "value": "Mango, Hyprland" },
-        { "key": "Colorscheme", "value": "Catppuccin Macho" }
+        {
+          "key": "Host",
+          "value": "futurekismo-oss",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "Shell",
+          "value": "Zsh",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "Terminal",
+          "value": "Zinc",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "Compositor",
+          "value": "Mango, Hyprland",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "Colorscheme",
+          "value": "Catppuccin Mocha",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        }
       ]
     },
     {
       "title": "- Laptop Stats",
+      "titleColor": {
+        "text": "#89b4fa, #89b4fa",
+        "line": "#585b70, #585b70"
+      },
       "fields": [
-        { "key": "Architecture", "value": "x86_64" },
-        { "key": "CPU", "value": "Celeron N4020 (2) @ 2.80GHz" },
-        { "key": "RAM", "value": "8 GiB" },
-        { "key": "GPU", "value": "Intel UHD Graphics 600" }
+        {
+          "key": "Architecture",
+          "value": "x86_64",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "CPU",
+          "value": "Celeron N4020 (2) @ 2.80GHz",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "RAM",
+          "value": "8 GiB",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        },
+        {
+          "key": "GPU",
+          "value": "Intel UHD Graphics 600",
+          "keyColor": "#cba6f7, #cba6f7",
+          "valueColor": "#cdd6f4, #cdd6f4"
+        }
       ]
     }
   ],
   "stats": {
     "title": "- GitHub Telemetry",
+    "titleColor": {
+      "text": "#89b4fa, #89b4fa",
+      "line": "#585b70, #585b70"
+    },
     "enabled": true,
     "rows": [
       {
@@ -57,9 +143,7 @@
         "left": { "key": "Issues", "value": "{{issues}}" },
         "right": { "key": "PRs", "value": "{{prs}}" }
       },
-      {
-        "left": { "key": "Lines of Code", "value": "{{loc}}" }
-      }
+      "loc"
     ]
   }
 }
