@@ -25,12 +25,6 @@
           "valueColor": "#cdd6f4, #cdd6f4"
         },
         {
-          "key": "Prefer",
-          "value": "TUIs & CLIs",
-          "keyColor": "#cba6f7, #cba6f7",
-          "valueColor": "#cdd6f4, #cdd6f4"
-        },
-        {
           "key": "Favourite Languages",
           "value": "{{languages}}",
           "keyColor": "#cba6f7, #cba6f7",
